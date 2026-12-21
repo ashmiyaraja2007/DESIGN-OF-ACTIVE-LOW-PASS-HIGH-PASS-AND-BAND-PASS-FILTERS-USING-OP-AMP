@@ -1,4 +1,4 @@
-# DESIGN-OF-ACTIVE-LOW-PASS-HIGH-PASS-AND-BAND-PASS-FILTERS-USING-OP-AMP
+# DESIGN-OF-ACTIVE-LOW-PASS-HIGH-PASS-AND-BAND-PASS-FILTERS-USING-OP-AMP.
 # AIM:
 To design and obtain the frequency response of
 i)	First order Low Pass Filter (LPF)
